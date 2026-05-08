@@ -38,4 +38,4 @@
 
 ## 在线游玩
 
-直接打开 [GitHub Pages](https://用户名.github.io/坦克仓库/) 链接即可游玩（待部署）。
+直接打开 [GitHub Pages](https://Xzj0111.github.io/-/) 链接即可游玩（需在仓库 Settings → Pages 中启用）。
